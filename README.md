@@ -30,7 +30,11 @@ All 5 must pass. A `sarah_voice.wav` is saved — play it to hear Sarah's voice.
 
 ### Step 4 — Start Sarah
 ```bash
-python agent.py start
+python agent.py start # for deployment
+
+#or 
+
+python terminal_agent.py console # for testing in terminal
 ```
 
 ### Step 5 — Call the number
